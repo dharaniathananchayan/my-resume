@@ -2,20 +2,9 @@
 
 **Python Backend Developer | AI/ML Enthusiast | Data Science & Analytics**
 
-## 🛠️ Skills
-
-- Python
-- Django & Flask
-- REST APIs
-- SQL (MySQL, PostgreSQL, SQLite)
-- Git & GitHub
-- Machine Learning
-- Data Science
-- Data Analytics
-
 ## 📄 Resume
 
-📥 **[Download My Resume](./Dharania-T.pdf)**
+📥 **[Download My Resume](./Dharania_Resume.pdf)**
 
 ## 📫 Connect with Me
 
